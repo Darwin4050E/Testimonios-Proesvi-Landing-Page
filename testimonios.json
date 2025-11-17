@@ -1,0 +1,26 @@
+[
+  {
+    "nombre": "Ralf Nacht",
+    "cargo": "Web Entrepreneur",
+    "foto": "./assets/img/avatar/avatar-4.jpg",
+    "mensaje": "Our members are so impressed. It's intuitive. It's clean. It's distraction free. If you're building a community."
+  },
+  {
+    "nombre": "Sebastian Toft",
+    "cargo": "Web Developer",
+    "foto": "./assets/img/avatar/avatar-5.jpg",
+    "mensaje": "Our members are so impressed. It's intuitive. It's clean. It's distraction free. If you're building a community."
+  },
+  {
+    "nombre": "Bao Shen",
+    "cargo": "UI/UX Designer",
+    "foto": "./assets/img/avatar/avatar-6.jpg",
+    "mensaje": "Our members are so impressed. It's intuitive. It's clean. It's distraction free. If you're building a community."
+  },
+  {
+    "nombre": "Emanuel Velzeboer",
+    "cargo": "Graphics Designer",
+    "foto": "./assets/img/avatar/avatar-7.jpg",
+    "mensaje": "Our members are so impressed. It's intuitive. It's clean. It's distraction free. If you're building a community."
+  }
+]
